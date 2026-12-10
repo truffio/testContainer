@@ -1,0 +1,8 @@
+services:
+  web:
+    build: .
+    image: testcontainer:latest
+    container_name: testcontainer
+    ports:
+      - "8080:80"
+    restart: unless-stopped
